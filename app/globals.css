@@ -6,6 +6,11 @@
   width: 2.75rem;
   height: 2.75rem;
 }
+
+html,body{
+  height: 100%;
+  overflow:hidden;
+}
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
