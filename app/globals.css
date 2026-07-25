@@ -2,6 +2,10 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
+.cl-avatarBox {
+  width: 2.75rem;
+  height: 2.75rem;
+}
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
