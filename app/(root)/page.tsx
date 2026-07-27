@@ -7,17 +7,5 @@ import { UserButton } from "@clerk/nextjs";
 export default async function Home() {
   const { userId } = await auth();
 
-  return (
-    <div>
-      {userId ? (
-        <div>
-          <UserButton/>
-        </div>
-      ) : (
-        <Link href="/sign-in">
-          <Button>Sign In</Button>
-        </Link>
-      )}
-    </div>
-  );
+  return null;
 }

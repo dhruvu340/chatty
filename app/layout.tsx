@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import ConvexClientProvider from "@/providers/ConvexClientProvider";
 import { Authenticated, AuthLoading } from "convex/react";
 import LoadingLogo from "@/components/shared/loadingLogo";
+import { TooltipProvider } from "@/components/ui/tooltip";
 
 
 const inter = Inter({subsets:['latin'],variable:'--font-sans'});
@@ -36,7 +37,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <ConvexClientProvider>
-          {children}
+          <TooltipProvider>{children}</TooltipProvider>
         </ConvexClientProvider>
           </body>
     </html>
